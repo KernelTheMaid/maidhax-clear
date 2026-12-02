@@ -3,7 +3,7 @@
 #include "core/module_registry.hpp"
 #include "ui/notifications/notification_manager.hpp"
 #include "Includes/log.h"
-#include "game/il2cpp_oop.hpp"
+#include "il2cpp/il2cpp_oop.hpp"
 #include <squirrel.h>
 #include <imgui.h>
 

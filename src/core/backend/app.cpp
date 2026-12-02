@@ -19,7 +19,7 @@
 #include "core/hooks/hook_registry.hpp"
 #include "script/script_engine.hpp"
 #include "account/account.hpp"
-#include "game/gameFuncs.hpp"
+#include "il2cpp/il2cpp_api.hpp"
 
 namespace hx {
 
@@ -145,8 +145,8 @@ void* hacksThread(void*) {
         sleep(1);
     }
     LOGI("hacks: libil2cpp loaded");
-    InitGF();
-    LOGI("hacks: inited game functions");
+    InitIl2cppAPI();
+    LOGI("hacks: inited il2cpp-api");
     int installedTotal = 0;
     for (;;) {
         int total = (int) HookRegistry::get().all().size();

@@ -36,7 +36,7 @@ bool wantMouse(float x, float y);
 
 // --- общий boot (curl, script, хуки, потоки) ---------------------------------
 void bootCore();      // curl_global_init, script::init, первая установка хуков
-void startThreads();  // hacks (il2cpp/gameFuncs/хуки) + auth потоки
+void startThreads();  // il2cpp-api + auth потоки
 
 namespace detail {
 // вызывает maidhax_main() из mod_main.cpp ровно один раз

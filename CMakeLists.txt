@@ -83,6 +83,10 @@ set(CORE_SRC
         src/core/module_registry.cpp
         src/core/module_manager.cpp
 )
+set(IL2CPP_SRC
+        src/il2cpp/il2cpp_api.cpp
+        src/il2cpp/il2cpp_oop.cpp
+)
 set(NET_SRC
         src/net/http_client.cpp
         src/net/firebase_client.cpp
@@ -106,32 +110,9 @@ set(SCRIPT_SRC
         src/script/api.cpp
 )
 set(MODULE_SRC
-        src/modules/misc/god.cpp
-        src/modules/misc/antiKick.cpp
-        src/modules/misc/ownerGet.cpp
-        src/modules/misc/playerCount.cpp
-        src/modules/misc/nameHook.cpp
-        src/modules/misc/esp.cpp
-        src/modules/misc/watermark.cpp
-        src/modules/misc/chams.cpp
-        src/modules/misc/orbit.cpp
-        src/modules/misc/soundboard.cpp
-        src/modules/misc/speed.cpp
         src/modules/misc/ScriptingModule.cpp
-        src/modules/misc/healthAdder.cpp
-        src/modules/misc/playerSelect.cpp
-        src/modules/misc/zombieSpawner.cpp
-        src/modules/misc/chatSender.cpp
-        src/modules/misc/chatBypass.cpp
-        src/modules/misc/sceneExplorer.cpp
-        src/modules/misc/objLoader.cpp
-        src/modules/misc/runtimeObjSpawner.cpp
-        src/modules/misc/glbLoader.cpp
-        src/modules/misc/playerKicker.cpp
-        src/modules/misc/chatImageSender.cpp
-        src/modules/misc/flight.cpp
-        src/modules/misc/heliHeight.cpp
-        src/modules/misc/tamagotchi.cpp
+        src/modules/misc/soundboard.cpp
+        src/modules/misc/watermark.cpp
 )
 set(HOOKS_SRC
         src/hooks/libc/open.cpp
@@ -163,6 +144,7 @@ add_library(${MODULE_NAME} SHARED
         ${BACKEND_SRC}
         stb_image_impl.cpp
         ${CORE_SRC}
+        ${IL2CPP_SRC}
         ${NET_SRC}
         ${ACCOUNT_SRC}
         ${UI_SRC}

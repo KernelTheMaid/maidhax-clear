@@ -1,7 +1,6 @@
 #include "modules/misc/soundboard.hpp"
 #include "core/module_registry.hpp"
-#include "game/gameFuncs.hpp"
-#include "game/il2cpp_oop.hpp"
+#include "il2cpp/il2cpp_oop.hpp"
 #include "Includes/log.h"
 #include "libs/dobbyshit.h"
 #include <imgui.h>

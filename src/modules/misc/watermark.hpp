@@ -13,19 +13,8 @@ public:
     void onRender() override;
 
 private:
-    bool initApi();
-    void refreshRoom();
-
     bool showAccount_ = true;
-    bool showRoom_ = false;
     int position_ = 0; // 0 = справа, 1 = по центру
 
-    bool apiReady_ = false;
-    void* photonNetworkClass_ = nullptr;
-    void* roomClass_ = nullptr;
-    void* miGetCurrentRoom_ = nullptr;
-    void* miRoomGetName_ = nullptr;
-
-    std::string roomName_;
     uint64_t frame_ = 0;
 };

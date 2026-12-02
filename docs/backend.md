@@ -35,7 +35,7 @@ src/
 - **Бекенды** только «подводят провода»: internal грузит Dex и отдаёт рендер
   Java-стороне; external грузится через Zygisk, вешает Dobby-хуки на
   `eglSwapBuffers` (рендер) и `InputConsumer::initializeMotionEvent` (ввод).
-- Всё остальное (`src/modules/**`, `src/hooks/**`, `src/game/**`, `src/ui/**`,
+- Всё остальное (`src/modules/**`, `src/hooks/**`, `src/il2cpp/**`, `src/ui/**`,
   скрипты, аккаунт, сеть) — общий код, попадает в оба артефакта без изменений.
 
 ## Как писать фичи для обоих бекендов
