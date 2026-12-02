@@ -1,0 +1,6 @@
+id=maidhax_external
+name=MaidHax External (Zygisk)
+version=v1.0
+versionCode=1
+author=kernelthemaid
+description=MaidHax external build — Zygisk module (shared codebase with the internal lib)
